@@ -16,7 +16,7 @@
     "highlightjs_language": "dart"
   },
   "test_runner": {
-    "average_run_time": 8
+    "average_run_time": 2
   },
   "files": {
     "solution": [
